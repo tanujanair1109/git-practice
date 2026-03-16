@@ -1,3 +1,1 @@
-Learning git step-by-step
-This is feature development
-Login feature code
+Code from master branch
